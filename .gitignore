@@ -1,0 +1,22 @@
+# Compiled binaries
+cpu_scheduler
+*.o
+*.exe
+
+# Build artifacts
+*.out
+*.a
+*.so
+*.dylib
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
