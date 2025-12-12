@@ -1,3 +1,4 @@
+### command to run coproject "./cpu_scheduler" ###
 # CPU Scheduler Simulator
 
 A comprehensive CPU scheduling algorithm simulator that demonstrates and compares different process scheduling strategies used in operating systems. This project implements multiple scheduling algorithms and provides detailed performance metrics to help understand the trade-offs between different scheduling approaches.
@@ -174,7 +175,9 @@ OSproject/
 
 ## Input Flow and Code Execution
 
-Here's a detailed breakdown of how each input affects the code execution:
+##########################################################################
+Here's a detailed breakdown of how each input affects the code execution: VERY IMPORTANT SECTION ⬇︎
+##########################################################################
 
 ### 1. Process Information Input (Lines 13-28)
 

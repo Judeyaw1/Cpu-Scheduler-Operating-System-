@@ -1,6 +1,5 @@
 #ifndef CPU_SCHEDULER_H
 #define CPU_SCHEDULER_H
-
 #include <iostream>
 #include <vector>
 #include <memory>

@@ -58,7 +58,7 @@ int main() {
             // Priority scheduling algorithm with optional preemption.
             // User specifies whether preemption is enabled or disabled.
             // Creates a PriorityScheduler instance based on user preference.
-            cout << "Preemptive? (No / Yes): ";
+            cout << "Preemptive? (1 = Yes, 0 = No): ";
             int preemptive;
             cin >> preemptive;
             scheduler = make_unique<PriorityScheduler>(preemptive != 0);
@@ -112,7 +112,7 @@ int main() {
     Simulation sim(std::move(scheduler), cpus);
     sim.load(processes);
 
-    cout << "Verbose output? ( No / Yes ): ";
+    cout << "Verbose output? (1 = Yes, 0 = No): ";
     int verbose;
     cin >> verbose;
 
